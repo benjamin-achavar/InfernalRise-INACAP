@@ -1,0 +1,6 @@
+build/** linguist-vendored
+*.exe binary
+*.dll binary
+*.resS binary
+*.resource binary
+*.assets binary
