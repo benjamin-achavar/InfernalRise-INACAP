@@ -57,8 +57,6 @@ A medida que avanza, Kael recupera fragmentos de su humanidad y desbloquea habil
 - **Eventos:** escenas cinemáticas y cambios dinámicos de ambientación.
 - **Modo Infernal:** ascenso contrarreloj huyendo de lava ascendente con cámara automática.
 
-![Combate y plataformas](https://github.com/user-attachments/assets/2a131ac4-49c2-49e8-8f89-d967ca8d1c76)
-
 ---
 
 ## 👾 Enemigos y Jefes
